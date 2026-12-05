@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Portal login">
+  <title>Campus Portal | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+  <main class="login-page">
+    <section class="login-visual" aria-label="Campus overview">
+      <div class="brand brand-light">
+        <span class="brand-mark">C</span>
+        <span>Campus Portal</span>
+      </div>
+      <div class="visual-copy">
+        <p class="eyebrow light">WELCOME TO CAMPUS</p>
+        <h1>Everything you need to succeed.</h1>
+        <p>Manage classes, track progress, and stay connected with your campus community.</p>
+      </div>
+      <div class="visual-dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <section class="login-panel">
+      <div class="brand brand-dark mobile-brand">
+        <span class="brand-mark">C</span>
+        <span>Campus Portal</span>
+      </div>
+
+      <form class="login-card" id="loginForm" novalidate>
+        <div class="login-heading">
+          <p class="eyebrow">STUDENT ACCESS</p>
+          <h2>Welcome back</h2>
+          <p>Sign in to continue to your dashboard.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="student@college.edu" autocomplete="email" required>
+          <small class="error-message" id="emailError"></small>
+        </div>
+
+        <div class="form-field">
+          <div class="label-row">
+            <label for="password">Password</label>
+            <button type="button" class="text-button" id="forgotPassword">Forgot password?</button>
+          </div>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" placeholder="Enter at least 6 characters" autocomplete="current-password" minlength="6" required>
+            <button type="button" class="password-toggle" id="passwordToggle" aria-label="Show password">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+            </button>
+          </div>
+          <small class="error-message" id="passwordError"></small>
+        </div>
+
+        <label class="remember-row">
+          <input type="checkbox" id="rememberMe">
+          <span>Remember me</span>
+        </label>
+
+        <button type="submit" class="primary-button">Sign in <span aria-hidden="true">→</span></button>
+        <p class="login-help">Need help? <a href="mailto:support@campus.edu">Contact support</a></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
